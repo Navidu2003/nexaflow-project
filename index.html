@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">Nexa<span>Flow</span></a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#steps">How It Works</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+        <a href="#contact" class="btn btn-primary nav-cta">Get Started</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features" onclick="closeMenu()">Features</a>
+      <a href="#steps" onclick="closeMenu()">How It Works</a>
+      <a href="#testimonials" onclick="closeMenu()">Reviews</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <span class="tag reveal">✦ Full Stack · Batch 2026</span>
+        <h1 class="reveal">
+          Build Interfaces<br>
+          That <span class="accent" id="typedText">Adapt.</span>
+          <span class="cursor"></span>
+        </h1>
+        <p class="hero-desc reveal">
+          A responsive frontend built with pure HTML, CSS &amp; JavaScript.
+          No frameworks — just clean architecture that works on every device.
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="#features" class="btn btn-primary">Explore Features →</a>
+          <a href="#steps" class="btn btn-outline">How It Works</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="hero-stat">
+            <span class="stat-num" data-count="6">0</span>
+            <span class="stat-label">Steps</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="hero-stat">
+            <span class="stat-num" data-count="3">0</span>
+            <span class="stat-label">Pillars</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="hero-stat">
+            <span class="stat-num" data-count="100">0</span>
+            <span class="stat-label">% Responsive</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Browser Mockup -->
+      <div class="hero-visual reveal">
+        <div class="browser">
+          <div class="browser-bar">
+            <div class="dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="url-bar">nexaflow.app</div>
+          </div>
+          <div class="browser-body">
+            <div class="mock-nav"></div>
+            <div class="mock-hero">
+              <div class="mock-line big"></div>
+              <div class="mock-line medium"></div>
+              <div class="mock-btns">
+                <div class="mock-btn fill"></div>
+                <div class="mock-btn empty"></div>
+              </div>
+            </div>
+            <div class="mock-cards">
+              <div class="mock-card">
+                <div class="mock-icon" style="background:rgba(165,133,111,0.25)"></div>
+                <div class="mock-line small"></div>
+                <div class="mock-line tiny"></div>
+              </div>
+              <div class="mock-card">
+                <div class="mock-icon" style="background:rgba(160,212,224,0.3)"></div>
+                <div class="mock-line small"></div>
+                <div class="mock-line tiny"></div>
+              </div>
+              <div class="mock-card">
+                <div class="mock-icon" style="background:rgba(165,133,111,0.15)"></div>
+                <div class="mock-line small"></div>
+                <div class="mock-line tiny"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-wrap">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+
+  <!-- FEATURES SECTION -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tag">Core Technologies</span>
+        <h2>Three Raw Materials</h2>
+        <p class="section-desc">No frameworks. No shortcuts. Master the fundamentals that power every modern interface.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card reveal">
+          <div class="card-icon">🏗️</div>
+          <h3>HTML5 — The Infrastructure</h3>
+          <p>Semantic landmarks and structural meaning. Not just divs — the right element for the right job. Provides a table of contents for screen readers and AI.</p>
+          <span class="card-link">Learn more →</span>
+        </div>
+        <div class="card reveal reveal-d1">
+          <div class="card-icon">🎨</div>
+          <h3>CSS3 — The Skin</h3>
+          <p>Responsive styling using Grid for page layouts and Flexbox for components. Container Queries, fluid typography with clamp(), and mobile-first breakpoints.</p>
+          <span class="card-link">Learn more →</span>
+        </div>
+        <div class="card reveal reveal-d2">
+          <div class="card-icon">⚙️</div>
+          <h3>JavaScript — The Logic</h3>
+          <p>Basic state management and interactive functionality. Theme switching, scroll detection, counter animations — pure vanilla JS, zero dependencies.</p>
+          <span class="card-link">Learn more →</span>
+        </div>
+        <div class="card reveal reveal-d1">
+          <div class="card-icon">📱</div>
+          <h3>Mobile-First Design</h3>
+          <p>Start single column. Use min-width media queries to expand. Every layout decision begins on the smallest screen first.</p>
+          <span class="card-link">Learn more →</span>
+        </div>
+        <div class="card reveal reveal-d2">
+          <div class="card-icon">♿</div>
+          <h3>WCAG Accessibility</h3>
+          <p>Strict accessibility adherence. Focus rings, ARIA labels, semantic color contrast, and keyboard navigation built in from the start.</p>
+          <span class="card-link">Learn more →</span>
+        </div>
+        <div class="card reveal reveal-d3">
+          <div class="card-icon">🎯</div>
+          <h3>2025 Design System</h3>
+          <p>Mocha Mousse, Ethereal Blue, Moonlit Grey. Montserrat headlines with Roboto body — max 2 font families, 3 weights, warm &amp; grounded aesthetics.</p>
+          <span class="card-link">Learn more →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS SECTION -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-box reveal">
+          <div class="stat-big" data-count="1920">0</div>
+          <div class="stat-lbl">Max Width (px)</div>
+        </div>
+        <div class="stat-box reveal reveal-d1">
+          <div class="stat-big" data-count="768">0</div>
+          <div class="stat-lbl">Tablet Breakpoint (px)</div>
+        </div>
+        <div class="stat-box reveal reveal-d2">
+          <div class="stat-big" data-count="100">0</div>
+          <div class="stat-lbl">Accessibility Score</div>
+        </div>
+        <div class="stat-box reveal reveal-d3">
+          <div class="stat-big" data-count="3">0</div>
+          <div class="stat-lbl">Screen Size Targets</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS SECTION -->
+  <section class="steps-section" id="steps">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tag">The Roadmap</span>
+        <h2>Six Steps to Execution</h2>
+        <p class="section-desc">A strategic framework from discovery to audit.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step reveal">
+          <div class="step-num">1</div>
+          <h3>Discovery</h3>
+          <p>Define "How Might We" — research user pain points using Empathy Maps. We do not guess; we research.</p>
+        </div>
+        <div class="step reveal reveal-d1">
+          <div class="step-num">2</div>
+          <h3>Wireframe</h3>
+          <p>Grayscale, mobile-first layouts. If it doesn't work in grayscale, color won't fix it.</p>
+        </div>
+        <div class="step reveal reveal-d2">
+          <div class="step-num">3</div>
+          <h3>Semantics</h3>
+          <p>Build HTML landmarks first. Header, nav, main, article, footer — the skeleton everything else sits on.</p>
+        </div>
+        <div class="step reveal reveal-d1">
+          <div class="step-num">4</div>
+          <h3>Style</h3>
+          <p>Apply CSS Grid, Flexbox, and the 2025 palette. Fluid typography with clamp(). Mobile-first breakpoints.</p>
+        </div>
+        <div class="step reveal reveal-d2">
+          <div class="step-num">5</div>
+          <h3>Logic</h3>
+          <p>Add JavaScript state and interactivity. Theme toggle, scroll behaviors, counters, typed text.</p>
+        </div>
+        <div class="step reveal reveal-d3">
+          <div class="step-num">6</div>
+          <h3>Audit</h3>
+          <p>Measure LCP, CLS, run Lighthouse accessibility audit. Verify on real devices. Ship when polished.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tag">Intern Reviews</span>
+        <h2>What Developers Are Saying</h2>
+        <p class="section-desc">From interns who completed Project 1 at DecodeLabs.</p>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card featured reveal">
+          <div class="stars">★★★★★</div>
+          <p>"I thought I knew responsive design from YouTube tutorials. This project taught me the difference between knowing theory and actually architecting it. Mobile-first changed the way I think forever."</p>
+          <div class="testi-author">
+            <div class="avatar av1">AK</div>
+            <div>
+              <strong>Arjun Kumar</strong>
+              <span>Full-Stack Intern · Batch 2026</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal reveal-d1">
+          <div class="stars">★★★★★</div>
+          <p>"The no-frameworks rule was frustrating at first. But by the end of Week 1, I had a deep understanding of how CSS Grid actually works — not just how to write a class name."</p>
+          <div class="testi-author">
+            <div class="avatar av2">PS</div>
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>Frontend Developer · Batch 2025</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal reveal-d2">
+          <div class="stars">★★★★★</div>
+          <p>"The Empathy Map exercise was a game-changer. I'd always jumped straight to code. Starting with research made my interface actually solve real problems, not just look pretty."</p>
+          <div class="testi-author">
+            <div class="avatar av3">MR</div>
+            <div>
+              <strong>Mohammed Raza</strong>
+              <span>Full-Stack Intern · Batch 2026</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal reveal-d3">
+          <div class="stars">★★★★★</div>
+          <p>"Earning the badge felt like a real milestone. The quality verification was strict — which made me proud when I passed. This genuinely belongs in any frontend portfolio."</p>
+          <div class="testi-author">
+            <div class="avatar av2">SL</div>
+            <div>
+              <strong>Sneha Lal</strong>
+              <span>UI/UX Designer · Batch 2025</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="cta-box reveal">
+        <span class="tag cta-tag">DecodeLabs · Project 1</span>
+        <h2>You Are The Architect.</h2>
+        <p>Your code determines who has access to information and how the world experiences it. Open your IDE. Initialize the repo. Begin with the blueprint.</p>
+        <div class="cta-buttons">
+          <a href="mailto:decodelabs.tech@gmail.com" class="btn btn-white">Start Building →</a>
+          <a href="https://www.decodelabs.tech" target="_blank" class="btn btn-ghost">Visit DecodeLabs</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo">Nexa<span>Flow</span></span>
+          <p>A Full-Stack Development training project by DecodeLabs. Built with pure HTML, CSS &amp; JavaScript.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Project</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#steps">Roadmap</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Get Started</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Tech Stack</h4>
+          <ul>
+            <li><a href="#">HTML5 Semantics</a></li>
+            <li><a href="#">CSS Grid &amp; Flex</a></li>
+            <li><a href="#">Vanilla JavaScript</a></li>
+            <li><a href="#">WCAG Standards</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>DecodeLabs</h4>
+          <ul>
+            <li><a href="https://www.decodelabs.tech" target="_blank">Website</a></li>
+            <li><a href="mailto:decodelabs.tech@gmail.com">Email</a></li>
+            <li><a href="#">Batch 2026</a></li>
+            <li><a href="#">Lucknow, India</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 NexaFlow · Powered by DecodeLabs</p>
+        <span class="footer-badge">Project 1 · Responsive Frontend</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
